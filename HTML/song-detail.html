@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Song Detail | C'Groovy</title>
+  <link rel="stylesheet" href="../CSS/song-detail.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">C'Groovy</div>
+    <div class="hamburger">&#9776;
+      <ul class="hamburger-menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="song-detail.html?id=always" class="current">Song Detail</a></li>
+        <li><a href="song-collection.html">Song Collection</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="about-us.html">About Us</a></li>
+      <li class="dropdown">
+        <div class="dropdown-container">
+          <a href="">Song Option</a>
+          <ul class="dropdown-menu">
+            <li><a href="song-detail.html?id=msjackson" class="current">Song Detail</a></li>
+            <li><a href="song-collection.html">Song Collection</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </nav>
+  <div class="song-detail-container">
+    <div class="song-image">
+      <img id="album-cover" src="" alt="Album Cover">
+    </div>
+    <div class="song-info">
+      <h2 id="song-title">Loading...</h2>
+      <p><strong>Artist:</strong> <span id="song-artist"></span></p>
+      <p><strong>Album:</strong> <span id="song-album"></span></p>
+      <p><strong>Release Year:</strong> <span id="song-year"></span></p>
+      <p><strong>Genre:</strong> <span id="song-genre"></span></p>
+      <p><strong>Duration:</strong> <span id="song-duration"></span></p>
+      <p id="song-description"></p>
+      <audio id="audio-player" controls style="margin-top: 15px; width: 100%;">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+    <div class="song-lyrics">
+      <h3>Lyrics</h3>
+      <pre id="song-lyrics"></pre>
+    </div>
+  </div>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <div class="logo-contain">
+        <h3>C'Groovy</h3>
+        <p>Your daily soundtrack companion.</p>
+      </div>
+      <div class="social-media">
+        <p class="connect-title">Connect with us</p>
+        <div class="media-logo">
+          <a href="#"><img src="../Assets/Image/facebook-icon.png" alt="Facebook"></a>
+          <a href="#"><img src="../Assets/Image/twitter-icon.png" alt="Twitter"></a>
+          <a href="#"><img src="../Assets/Image/instagram-icon.png" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <div><strong>Email:</strong> support@cgroovy.com</div>
+      <div><strong>Phone:</strong> +62 812-3456-7890</div>
+      <div><strong>Address:</strong> Jl. Melodi Raya No.88, Jakarta</div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 C'Groovy. All rights reserved.</p>
+    </div>
+  </div>
+  <script src="../JS/songs-scripts.js" type="module"></script>
+</body>
+
+</html>

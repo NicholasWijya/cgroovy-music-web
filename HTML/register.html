@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - C'Groovy</title>
+  <link rel="stylesheet" href="../CSS/register.css" />
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">C'Groovy</div>
+    <div class="hamburger">&#9776;
+      <ul class="hamburger-menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="song-detail.html?id=always">Song Detail</a></li>
+        <li><a href="">Song Collection</a></li>
+        <li><a href="register.html" class="current">Register</a></li>
+      </ul>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about-us.html">About Us</a></li>
+      <li class="dropdown">
+        <div class="dropdown-container">
+          <a href="">Song Option</a>
+          <ul class="dropdown-menu">
+            <li><a href="song-detail.html?id=always">Song Detail</a></li>
+            <li><a href="song-collection.html">Song Collection</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="register.html" class="current">Register</a></li>
+    </ul>
+  </nav>
+  <div class="form-container">
+    <h1>Register</h1>
+    <form id="registerForm">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" />
+        <p class="error-msg" id="nameError"></p>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" />
+        <p class="error-msg" id="emailError"></p>
+      </div>
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" />
+        <p class="error-msg" id="passwordError"></p>
+      </div>
+      <div class="form-group">
+        <label for="age">Age:</label>
+        <input type="number" id="age" min="1" />
+        <p class="error-msg" id="ageError"></p>
+      </div>
+      <div class="form-group gender-group">
+        <label>Gender:</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="male" /> Male</label>
+          <label><input type="radio" name="gender" value="female" /> Female</label>
+        </div>
+        <p class="error-msg" id="genderError"></p>
+      </div>
+      <div class="form-group">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </div>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <div class="logo-contain">
+        <h3>C'Groovy</h3>
+        <p>Your daily soundtrack companion.</p>
+      </div>
+      <div class="social-media">
+        <p class="connect-title">Connect with us</p>
+        <div class="media-logo">
+          <a href="#"><img src="../Assets/Image/facebook-icon.png" alt="Facebook"></a>
+          <a href="#"><img src="../Assets/Image/twitter-icon.png" alt="Twitter"></a>
+          <a href="#"><img src="../Assets/Image/instagram-icon.png" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <div><strong>Email:</strong> support@cgroovy.com</div>
+      <div><strong>Phone:</strong> +62 812-3456-7890</div>
+      <div><strong>Address:</strong> Jl. Melodi Raya No.88, Jakarta</div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 C'Groovy. All rights reserved.</p>
+    </div>
+  </div>
+  <script src="../JS/register.js"></script>
+</body>
+</html>

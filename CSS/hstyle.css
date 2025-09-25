@@ -1,0 +1,534 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: rgb(31, 38, 42);
+    color: white;
+}
+
+.navbar {
+    position: fixed;
+    display: flex;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    color: white;
+    height: 80px;
+    width: 100%;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: 800;
+    margin-left: 32px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    list-style-type: none;
+    color: white;
+    padding: 8px 12px;
+    transition: 0.3s;
+    display: inline-block;
+    margin-right: 30px;
+    font-size: 24px;
+}
+
+.nav-menu a:hover {
+    background-color: #444;
+    border-radius: 4px;
+}
+
+.dropdown-container {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1f1f1f;
+    list-style: none;
+    padding: 0;
+    border-radius: 10px;
+    min-width: 200px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid #444;
+    margin: 0;
+    padding: 0;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu li a {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s ease, padding-left 0.3s ease;
+    box-sizing: border-box;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #555;
+    padding-left: 25px;
+}
+
+.dropdown-container:hover .dropdown-menu {
+    display: block;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    margin-right: 32px;
+    position: relative;
+}
+
+.hamburger:hover {
+    transform: scale(1.1);
+}
+
+.hamburger-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+.nav-menu a.current,
+.hamburger-menu a.current {
+    background-color: #fca024;
+    color: black;
+    border-radius: 4px;
+}
+
+.hamburger-menu li {
+    border-bottom: 1px solid #444;
+}
+
+.hamburger-menu li a {
+    display: block;
+    padding: 12px 25px;
+    color: white;
+    font-size: 16px;
+    transition: background 0.3s ease, padding-left 0.3s;
+}
+
+.hamburger-menu li a:hover {
+    background-color: #555;
+    padding-left: 25px;
+}
+
+.gapbar {
+    width: 100%;
+    height: 5em;
+}
+
+.slider-container {
+    width: 90%;
+    max-width: 1200px;
+    height: 45vh;
+    margin: 2em auto 1em;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.slider-wrapper {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+    flex: 0 0 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.3s;
+}
+
+.slide img:hover {
+    filter: brightness(85%);
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2em;
+    background-color: rgba(252, 160, 36, 0.6);
+    border: none;
+    color: white;
+    padding: 0.3em 0.6em;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.arrow:hover {
+    background-color: #fca024;
+}
+
+.arrow.left {
+    left: 15px;
+}
+
+.arrow.right {
+    right: 15px;
+}
+
+.collection {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.collection-media {
+    background-color: #1e1e1e;
+    border-radius: 16px;
+    padding: 30px;
+    width: 90%;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.collection-media h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #fca024;
+    font-weight: bold;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background-color: #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card-title h3 {
+    padding: 10px;
+    font-size: 18px;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.content-21 {
+    margin: 40px auto;
+    padding: 30px;
+    width: 90%;
+    background-color: #1c1c1c;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-title1 h2 {
+    font-size: 32px;
+    color: #fca024;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.card-container1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.card1 {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.05);
+}
+
+.card1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(255, 255, 255, 0.1);
+}
+
+.card1 img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content1 {
+    padding: 16px;
+    text-align: center;
+}
+
+.card-content1 h1 {
+    font-size: 20px;
+    color: #fca024;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.card-content1 .btn {
+    background-color: #fca024;
+    color: black;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card-content1 .btn:hover {
+    background-color: #ffb647;
+}
+
+.footer-container {
+    background-color: #111;
+    color: #eee;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 40px 30px 20px;
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #444;
+    padding-bottom: 20px;
+}
+
+.logo-contain h3 {
+    color: #fca024;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.logo-contain p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.media-logo {
+    display: flex;
+    gap: 15px;
+}
+
+.media-logo a img {
+    width: 26px;
+    height: 26px;
+    transition: transform 0.3s;
+}
+
+.media-logo a:hover img {
+    transform: scale(1.1);
+    filter: brightness(70%);
+}
+
+p,
+li {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin: 25px 0;
+    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #ccc;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.social-media {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.connect-title {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 8px;
+}
+
+@media(max-width:800px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        position: relative;
+    }
+
+    .hamburger:hover .hamburger-menu {
+        display: block;
+        flex-direction: column;
+    }
+
+    .logo {
+        font-size: 28px;
+        margin-left: 20px;
+    }
+
+    .slider-container {
+        width: 95%;
+        height: 30vh;
+    }
+
+    .collection-media {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .collection-media h1 {
+        font-size: 24px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 10px;
+    }
+
+    .card {
+        height: auto;
+    }
+
+    .card img {
+        height: 80px;
+    }
+
+    .card-title h3 {
+        font-size: 14px;
+    }
+
+    .content-21 {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .card-container1 {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 15px;
+    }
+
+    .card1 img {
+        height: 120px;
+    }
+
+    .card-content1 h1 {
+        font-size: 16px;
+    }
+
+    .card-content1 .btn {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+
+    p,
+    li {
+        font-size: 16px;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .logo-contain h3 {
+        font-size: 22px;
+    }
+
+    .footer-logo p {
+        font-size: 13px;
+    }
+
+    .social-media {
+        align-items: center;
+    }
+
+    .connect-title {
+        font-size: 13px;
+    }
+
+    .media-logo a img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .contact {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-size: 13px;
+        gap: 5px;
+    }
+
+    .copyright {
+        font-size: 11px;
+        margin-top: 10px;
+    }
+}
